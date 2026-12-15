@@ -85,7 +85,7 @@
 .home-section.final-cta .eyebrow{color:var(--orange-ink)}
 .home-section.final-cta .section-copy>p:last-child{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:.9rem}
 .home-section.final-cta .btn{margin:0 14px 0 0}
-.home-section[aria-labelledby="inline-enquiry-title"]{display:flex;align-items:center;min-height:100svh;min-height:100dvh;padding:clamp(32px,4vh,52px) 0;background:var(--bg)}
+.home-section[aria-labelledby="inline-enquiry-title"]{display:flex;align-items:center;min-height:100vh;min-height:100svh;min-height:100dvh;padding:clamp(32px,4vh,52px) 0;background:var(--bg)}
 .home-section[aria-labelledby="inline-enquiry-title"] .section-inner{width:100%;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:clamp(36px,5vw,88px);align-items:center}
 .home-section[aria-labelledby="inline-enquiry-title"] .section-title{max-width:480px;gap:18px}
 .home-section[aria-labelledby="inline-enquiry-title"] .section-title h2{max-width:10ch;font-size:clamp(3rem,5vw,4.6rem);line-height:1.04}

@@ -2,6 +2,7 @@
 .auth-screen {
   display: grid;
   align-items: center;
+  min-height: calc(100vh - 78px);
   min-height: calc(100svh - 78px);
   padding-block: clamp(28px, 5vw, 64px);
   background: var(--alt);
@@ -104,7 +105,7 @@
 }
 
 @media (max-width: 600px) {
-  .auth-screen { min-height: calc(100svh - 64px); padding-block: 20px; }
+  .auth-screen { min-height: calc(100vh - 64px); min-height: calc(100svh - 64px); padding-block: 20px; }
   .auth-layout { padding-inline: 16px; }
   .auth-panel { padding: 28px 22px; border-radius: 18px; }
   .auth-heading { margin-bottom: 24px; }

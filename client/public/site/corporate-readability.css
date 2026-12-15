@@ -10,7 +10,10 @@ button,input,select,textarea{font-family:inherit}
 .editorial-site .home-hero .booking-tabs button{color:var(--brand-ink)}
 .editorial-site .home-hero .booking-tabs button[aria-selected=true]{color:var(--brand-blue)}
 .editorial-site .site-footer .footer-wordmark{color:var(--brand-ink)}
-.editorial-site .site-footer{border-top:1px solid var(--border)}
+.editorial-site .site-footer{border-top:1px solid var(--border);background:var(--blue-soft);color:var(--body-ink)}
+.editorial-site .site-footer a{color:var(--brand-ink);-webkit-text-fill-color:currentColor}
+.editorial-site .site-footer h6{color:var(--brand-ink);-webkit-text-fill-color:currentColor}
+.editorial-site .site-footer p{color:var(--body-ink);-webkit-text-fill-color:currentColor}
 .editorial-site :is(.field,.booking-fields) :is(input:not([type=checkbox],[type=radio],[type=hidden]),select,textarea),.editorial-site .booking-date-trigger{color:var(--brand-ink);-webkit-text-fill-color:currentColor;background-color:#fff}
 ::placeholder{color:var(--muted-ink);opacity:1}
 input:-webkit-autofill,textarea:-webkit-autofill,select:-webkit-autofill{-webkit-text-fill-color:var(--brand-ink);box-shadow:0 0 0 1000px #fff inset}
