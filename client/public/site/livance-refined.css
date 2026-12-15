@@ -82,3 +82,16 @@ body[data-layout=home] .home-section[data-section='What customers tell us'] .sec
   .editorial-site .choice-card .choice-content>h3{font-size:clamp(1.45rem,3.9vh,2rem);max-width:22ch}
   .editorial-site .choice-card .choice-content>p{font-size:.94rem;line-height:1.55}
 }
+
+/* Final hover colors for filled blue actions across the public site. */
+.editorial-site .btn-primary:hover:not(:disabled):not([disabled]),
+.editorial-site .enquiry-form>.btn-primary:hover:not(:disabled),
+.editorial-site :is(.choice-actions,.hero-cta-pair,.hdr-actions)>.btn-primary:hover:not(:disabled),
+.editorial-site .home-hero .wc-hero-title .hero-cta-pair>.btn-primary:hover:not(:disabled),
+.editorial-site .choice-business .btn:hover,
+.editorial-site .photo-plan .plan-action:hover,
+.editorial-site .journey-switch button[aria-pressed=true]:hover{
+  background:var(--brand-orange);
+  border-color:var(--brand-orange);
+  color:#fff;
+}

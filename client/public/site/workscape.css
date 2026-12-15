@@ -31,3 +31,10 @@
 }
 @media print{.lv-motion-line-mask{overflow:visible}.lv-motion-line{translate:none!important;opacity:1!important}}
 
+/* Blue primary buttons use the brand orange on hover. */
+.btn-primary:hover:not(:disabled):not([disabled]){
+  background:var(--brand-orange);
+  border-color:var(--brand-orange);
+  color:#fff;
+}
+
