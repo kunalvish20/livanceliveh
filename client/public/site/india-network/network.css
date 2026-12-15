@@ -1,0 +1,20 @@
+/* Livance national network — scoped, light-mode editorial layout. */
+.national-network{background:#fff;color:var(--brand-ink,#172438);padding-block:clamp(52px,7vw,116px);overflow:hidden;isolation:isolate}
+.national-network .network-layout{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:clamp(24px,4vw,68px);align-items:center}
+.network-copy{min-width:0;max-width:510px;display:flex;flex-direction:column;align-items:flex-start;gap:clamp(17px,2vw,28px)}
+.network-copy .network-eyebrow{margin:0;font-size:12px;letter-spacing:.12em;font-weight:750;color:var(--brand-blue,#2563eb);line-height:1.5}
+.network-copy h2{margin:0;font-size:clamp(2.4rem,4.1vw,4.8rem);font-weight:740;letter-spacing:-.055em;line-height:1.09;color:var(--brand-ink,#172438)}
+.network-heading-mask{display:block;overflow:hidden;padding-block:.06em .11em;margin-block:-.06em -.11em}.network-heading-mask>span{display:block}.network-period{color:var(--brand-orange,#f97316)}
+.network-copy .network-description{font-size:clamp(1rem,1.25vw,1.2rem);line-height:1.75;margin:0;max-width:38ch;color:var(--body-ink,#374151)}
+.network-cta{display:inline-flex;align-items:center;min-height:48px;padding:11px 20px;border:1px solid var(--brand-blue,#2563eb);border-radius:7px;color:var(--brand-blue,#2563eb);background:#fff;text-decoration:none;font-weight:700;transition:background .25s,color .25s,border-color .25s}
+@media(hover:hover){.network-cta:hover{background:var(--brand-blue,#2563eb);color:#fff}}
+.network-cta:focus-visible{outline:2px solid var(--brand-blue,#2563eb);outline-offset:4px}
+.network-copy .network-note{margin:0;max-width:44ch;font-size:.78rem;line-height:1.65;color:#5b6575}
+.network-figure{position:relative;display:block;min-width:0;width:100%;aspect-ratio:720/700;margin:0;isolation:isolate;pointer-events:none}
+.network-figure>svg,.network-figure>canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.network-figure>canvas{visibility:hidden}.network-figure.is-ready>canvas{visibility:visible}.network-figure.is-ready>svg{visibility:hidden}
+.network-svg-label{font-family:inherit;font-size:15px;font-weight:700;fill:var(--brand-ink,#172438);stroke:#fff;stroke-width:3px;paint-order:stroke}
+@media(max-width:760px){.national-network .network-layout{grid-template-columns:minmax(0,1fr);gap:20px}.network-copy{max-width:100%;gap:17px}.network-copy h2{font-size:clamp(2.45rem,8.5vw,4rem)}.network-figure{max-width:580px;justify-self:center}.national-network{padding-block:50px 36px}}
+@media(max-width:360px){.network-copy h2{font-size:2.3rem}.network-copy .network-description{font-size:1rem}}
+@media(prefers-reduced-motion:reduce){.network-cta{transition:none}.network-figure>canvas{visibility:hidden!important}.network-figure>svg{visibility:visible!important}}
+@media print{.network-figure>canvas{visibility:hidden!important}.network-figure>svg{visibility:visible!important}}

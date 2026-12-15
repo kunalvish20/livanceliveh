@@ -1,0 +1,1 @@
+export const config=Object.freeze({desktop:5,mobile:3,compact:2,mobileWidth:760,draw:[2000,4000],hold:[500,1000],fade:[1000,2000],lead:[160,280],gap:[160,520],dprMax:2,desktopGrid:5.2,mobileGrid:6.7});
