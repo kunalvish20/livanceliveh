@@ -1,0 +1,80 @@
+/* Shared homepage client marquee: two equal sets make the linear loop seamless. */
+body[data-layout=home] .home-hero{padding-bottom:0}
+.client-marquee{
+  overflow:hidden;
+  padding:clamp(30px,3.5vw,50px) 0 clamp(34px,4vw,56px);
+  background:var(--surface,#fff);
+  border-block:1px solid var(--border,#dbe4f2);
+}
+.client-marquee .wrap{text-align:center}
+.client-marquee .eyebrow{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  margin:0 0 clamp(22px,2.6vw,34px);
+  color:var(--brand-action,#b94700);
+  font-size:.82rem;
+  font-weight:700;
+  letter-spacing:.2em;
+  text-transform:uppercase;
+}
+.client-marquee-window{
+  overflow:hidden;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);
+  mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);
+}
+.client-marquee-track{
+  display:flex;
+  width:max-content;
+  animation:client-marquee-drift 34s linear infinite;
+  will-change:transform;
+}
+.client-marquee-window:hover .client-marquee-track{animation-play-state:paused}
+.client-marquee-set{
+  display:flex;
+  flex:none;
+  align-items:center;
+  justify-content:space-around;
+  gap:clamp(40px,5vw,90px);
+  box-sizing:border-box;
+  width:max-content;
+  min-width:100vw;
+  padding-inline:clamp(24px,4vw,72px);
+}
+.client-marquee .lg{
+  display:inline-flex;
+  flex:none;
+  align-items:center;
+  justify-content:center;
+  gap:clamp(12px,1.6vw,22px);
+  height:auto;
+  min-height:56px;
+  min-width:0;
+  opacity:1;
+  filter:none;
+}
+.client-marquee .lg::before{
+  content:"";
+  display:block;
+  flex:none;
+  width:7px;
+  height:7px;
+  background:var(--brand-orange,#f97316);
+  transform:rotate(45deg);
+}
+.client-marquee .wm{
+  color:var(--muted-ink,#596579);
+  font:650 clamp(1.22rem,2vw,1.95rem)/1.2 var(--f-display,"Segoe UI",sans-serif);
+  letter-spacing:-.04em;
+  white-space:nowrap;
+  transition:color .25s ease;
+}
+.client-marquee .lg:hover .wm{color:var(--brand-blue,#2563eb)}
+.client-marquee .lg img{display:block;width:auto;max-width:190px;max-height:52px;object-fit:contain}
+@keyframes client-marquee-drift{to{transform:translate3d(-50%,0,0)}}
+@media(prefers-reduced-motion:reduce){
+  .client-marquee-window{-webkit-mask-image:none;mask-image:none}
+  .client-marquee-track{display:block;width:100%;animation:none;will-change:auto}
+  .client-marquee-set{width:100%;min-width:0;flex-wrap:wrap;justify-content:center;gap:14px 30px}
+  .client-marquee-set[aria-hidden="true"]{display:none}
+}

@@ -78,6 +78,10 @@ const referenceHome=fs.readFileSync(path.join(root,'content/workscape-home.html'
 function homeFromReference(p,preview){
  const allowed=file=>preview||(settings.approvedPhotos&&settings.approvedPhotoFiles.includes(file));
  let body=referenceHome.replace('{{heroImageClass}}',allowed('gh-workspace.webp')?' has-image':'').replace('{{bookingFinder}}',bookingFinder).replace('{{enquiryForm}}',formFor(p));
+ const clients=['Ola','Insaaj Technologies','Journey Routers','Vevirita Private Limited'];
+ const names=clients.map(name=>`<span class="lg"><span class="wm">${esc(name)}</span></span>`).join('');
+ const marquee=`<section class="client-marquee" aria-labelledby="client-marquee-title"><div class="wrap"><p class="eyebrow" id="client-marquee-title">Teams that work with Livance</p></div><div class="client-marquee-window"><div class="client-marquee-track"><div class="client-marquee-set">${names}</div><div class="client-marquee-set" aria-hidden="true">${names}</div></div></div></section>`;
+ body=body.replace('<section class="home-section content-section alt" data-section="What do you need?">',marquee+'<section class="home-section content-section alt" data-section="What do you need?">');
  body=body.replace(/<img\b[^>]*src="\/site\/([^"/]+)"[^>]*>/g,(tag,file)=>allowed(file)?tag:'');
  body=body.replace(/<figure class="wc-card-photo">\s*<\/figure>/g,'');
  if(!body.includes('class="is-active"')&&body.includes('data-demo-gallery'))body=body.replace(/(<div class="demo-gallery-feature"[^>]*>\s*<img) class=""/,'$1 class="is-active"');
