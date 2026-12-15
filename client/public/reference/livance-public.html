@@ -838,7 +838,7 @@ module.exports = { esc, markdown, inline, plain, slugify, readMinutes };
       var s2 = SIGNS[k], a = ADDONS.filter(function (x) { return x.key === k; })[0], tag = mode === 'pick' ? 'label' : 'div';
       return '<' + tag + ' class="sign-card"' + (mode === 'pick' ? '' : ' style="cursor:default"') + '><div class="sign-stage"><div class="sign ' + s2.style + '"><div><b data-sign-name>' + esc(name || 'Your Business Pvt Ltd') + '</b><small>Registered office</small></div></div></div>' +
         '<div class="sc-body"><div class="between"><span class="row" style="gap:10px">' + (mode === 'pick' ? '<input type="checkbox" value="' + k + '" data-signage>' : '') + '<b>' + s2.title + '</b></span>' + (a.tag ? '<span class="pill or">' + a.tag + '</span>' : '') + '</div>' +
-        '<div class="price"><b class="mono" style="font-size:1.35rem">' + rs0(a.price()) + '</b><span>/ year + GST</span></div><dl class="spec"><dt>Material</dt><dd>' + s2.material + '</dd><dt>Size</dt><dd>' + s2.size + '</dd><dt>Where</dt><dd>' + s2.where + '</dd><dt>Best for</dt><dd>' + s2.best + '</dd></dl></div></' + tag + '>';
+        '<div class="price"><b class="mono">' + rs0(a.price()) + '</b><span>/ year + GST</span></div><dl class="spec"><dt>Material</dt><dd>' + s2.material + '</dd><dt>Size</dt><dd>' + s2.size + '</dd><dt>Where</dt><dd>' + s2.where + '</dd><dt>Best for</dt><dd>' + s2.best + '</dd></dl></div></' + tag + '>';
     }).join('') + '</div>';
   }
   var KYC = {company:[],gst:[],address:[]};
